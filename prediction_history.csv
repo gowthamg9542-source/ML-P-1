@@ -1,0 +1,5 @@
+timestamp,age,gender,hypertension,heart_disease,married,work_type,residence_type,avg_glucose_level,bmi,smoking_status,prediction,confidence,risk_level
+2024-01-15 10:30:00,45,Male,0,0,1,Private,Urban,120.5,25.3,never smoked,No,0.82,Low
+2024-01-15 11:45:00,62,Female,1,0,1,Govt_job,Rural,145.2,28.1,formerly smoked,Yes,0.91,High
+2024-01-15 14:20:00,38,Male,0,0,1,Private,Urban,95.3,22.5,smokes,No,0.75,Low
+2026-06-30 12:24:59,26,Male,0,0,0,Govt_job,Urban,150.0,25.0,never smoked,No - Low Stroke Risk,0.59,🟡 Medium Risk
